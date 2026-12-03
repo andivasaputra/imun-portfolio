@@ -42,13 +42,6 @@
     .font-editorial {
       font-family: 'Newsreader', Georgia, serif;
     }
-    .edit-active [data-editable] {
-      outline: 1px dashed #C9A227;
-      background-color: rgba(201, 162, 39, 0.12);
-      border-radius: 3px;
-      padding: 2px 5px;
-      cursor: text;
-    }
   </style>
 </head>
 <body class="antialiased selection:bg-gold-500 selection:text-navy-950">
@@ -80,10 +73,6 @@
           <button onclick="openBriefModal()" class="hidden sm:inline-flex px-3 py-1.5 rounded border border-navy-700 text-xs font-medium text-slate-200 hover:border-gold-400 hover:text-gold-400 transition">
             Executive Brief
           </button>
-          <button id="editModeBtn" onclick="toggleEditMode()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-gold-500/50 bg-navy-900 text-xs font-medium text-gold-400 hover:bg-gold-500 hover:text-navy-950 transition">
-            <span id="editDot" class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
-            <span id="editBtnLabel">Edit Mode</span>
-          </button>
           <a href="#contact" class="px-3.5 py-1.5 rounded bg-gold-500 text-navy-950 text-xs font-semibold hover:bg-gold-400 transition">
             Get in Touch
           </a>
@@ -102,23 +91,23 @@
           <div class="inline-flex flex-wrap items-center gap-2 text-xs text-gold-400 font-medium tracking-wide uppercase">
             <span>United Nations Simulation & Diplomacy · 2026</span>
             <span class="text-slate-600">•</span>
-            <span class="text-slate-300" data-editable>Cimahi, Indonesia</span>
+            <span class="text-slate-300">Cimahi, Indonesia</span>
           </div>
 
           <div>
-            <h1 class="font-editorial text-4xl sm:text-5xl font-semibold tracking-tight text-white leading-tight" data-editable>
+            <h1 class="font-editorial text-4xl sm:text-5xl font-semibold tracking-tight text-white leading-tight">
               ANDIRA RAMADHAN JAYADWI
             </h1>
-            <p class="mt-2 text-xs sm:text-sm font-medium tracking-wider text-gold-400 uppercase" data-editable>
+            <p class="mt-2 text-xs sm:text-sm font-medium tracking-wider text-gold-400 uppercase">
               Student | IMUN Student Ambassador | Youth Engagement
             </p>
           </div>
 
-          <blockquote class="border-l-2 border-gold-500 pl-4 py-0.5 text-lg sm:text-xl font-editorial italic text-slate-200" data-editable>
+          <blockquote class="border-l-2 border-gold-500 pl-4 py-0.5 text-lg sm:text-xl font-editorial italic text-slate-200">
             "Connecting ideas. Exploring perspectives. Inspiring positive change."
           </blockquote>
 
-          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl" data-editable>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
             Building connections, exploring global perspectives and contributing to youth-led initiatives.
           </p>
 
@@ -148,9 +137,9 @@
                 />
               </div>
               <div>
-                <h2 class="font-editorial text-2xl font-semibold text-white leading-snug" data-editable>Student Ambassador</h2>
-                <p class="text-xs font-semibold tracking-widest uppercase text-gold-400 mt-1" data-editable>IMUN · 2026</p>
-                <p class="text-xs text-slate-400 mt-1.5" data-editable>Andira Ramadhan Jayadwi · Cimahi, Indonesia</p>
+                <h2 class="font-editorial text-2xl font-semibold text-white leading-snug">Student Ambassador</h2>
+                <p class="text-xs font-semibold tracking-widest uppercase text-gold-400 mt-1">IMUN · 2026</p>
+                <p class="text-xs text-slate-400 mt-1.5">Andira Ramadhan Jayadwi · Cimahi, Indonesia</p>
               </div>
             </div>
 
@@ -214,13 +203,13 @@
         <div class="lg:col-span-7 space-y-5">
           <div>
             <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Personal Narrative & UN Youth Alignment</span>
-            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1" data-editable>About Andira Ramadhan Jayadwi</h2>
-            <p class="text-sm sm:text-base font-medium text-slate-300 mt-2" data-editable>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1">About Andira Ramadhan Jayadwi</h2>
+            <p class="text-sm sm:text-base font-medium text-slate-300 mt-2">
               Bridging regional educational realities with multilateral global leadership from Cimahi, Indonesia to the international stage.
             </p>
           </div>
 
-          <div class="space-y-4 text-slate-300 text-sm leading-relaxed" data-editable>
+          <div class="space-y-4 text-slate-300 text-sm leading-relaxed">
             <p>
               Hailing from the academic and cultural community of Cimahi, West Java, Indonesia, I am a dedicated student and youth advocate invested in the dynamics of international relations, United Nations multilateralism, and global diplomacy. My journey is shaped by an inquisitive mindset—a drive to understand how multilateral dialogue, community resilience, and youth empowerment converge to address the defining challenges of our era.
             </p>
@@ -234,7 +223,7 @@
 
           <div class="bg-navy-950 rounded-lg p-5 border-l-2 border-gold-500">
             <div class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1.5">Guiding Ethos</div>
-            <p class="font-editorial italic text-lg text-slate-100" data-editable>
+            <p class="font-editorial italic text-lg text-slate-100">
               "Diplomacy begins where assumptions end—through earnest listening, factual rigor, and mutual respect for sovereign stories."
             </p>
             <div class="text-xs text-slate-400 mt-2">— Andira Ramadhan Jayadwi · Cimahi, Indonesia</div>
@@ -1053,26 +1042,6 @@
     }
     setInterval(updateClock, 1000);
     updateClock();
-
-    let isEditing = false;
-    function toggleEditMode() {
-      isEditing = !isEditing;
-      document.body.classList.toggle('edit-active', isEditing);
-      document.querySelectorAll('[data-editable]').forEach(el => {
-        el.contentEditable = isEditing;
-      });
-      const label = document.getElementById('editBtnLabel');
-      const dot = document.getElementById('editDot');
-      if (isEditing) {
-        label.textContent = 'Save Edits';
-        dot.classList.remove('bg-gold-400');
-        dot.classList.add('bg-emerald-400');
-      } else {
-        label.textContent = 'Edit Mode';
-        dot.classList.remove('bg-emerald-400');
-        dot.classList.add('bg-gold-400');
-      }
-    }
 
     function filterHonours(category, btn) {
       document.querySelectorAll('.honour-tab').forEach(t => {
