@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANDIRA RAMADHAN JAYADWI — IMUN Student Ambassador 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#071120',
+              900: '#0B192C',
+              800: '#132743',
+              700: '#1E3A5F',
+            },
+            gold: {
+              400: '#E5C158',
+              500: '#C9A227',
+              600: '#A68218',
+            }
+          },
+          fontFamily: {
+            serif: ['"Newsreader"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #071120;
+      color: #F8FAFC;
+    }
+    .font-editorial {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+    .edit-active [data-editable] {
+      outline: 1px dashed #C9A227;
+      background-color: rgba(201, 162, 39, 0.12);
+      border-radius: 3px;
+      padding: 2px 5px;
+      cursor: text;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- TOP NAVIGATION -->
+  <header class="sticky top-0 z-50 bg-navy-950/95 backdrop-blur border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded border border-gold-500/70 bg-navy-900 flex items-center justify-center text-gold-400 font-editorial font-semibold text-base">
+            AR
+          </div>
+          <div>
+            <div class="text-xs sm:text-sm font-semibold tracking-wide uppercase text-white">ANDIRA RAMADHAN JAYADWI</div>
+            <div class="text-[10px] tracking-widest uppercase text-gold-400">IMUN · 2026</div>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6 text-xs font-medium tracking-wider uppercase text-slate-300">
+          <a href="#about" class="hover:text-gold-400 transition">About</a>
+          <a href="#experience" class="hover:text-gold-400 transition">Experience</a>
+          <a href="#affiliations" class="hover:text-gold-400 transition">Affiliations</a>
+          <a href="#achievements" class="hover:text-gold-400 transition">Achievements</a>
+          <a href="#global-affairs" class="hover:text-gold-400 transition">Global Affairs</a>
+          <a href="#gallery" class="hover:text-gold-400 transition">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button onclick="openBriefModal()" class="hidden sm:inline-flex px-3 py-1.5 rounded border border-navy-700 text-xs font-medium text-slate-200 hover:border-gold-400 hover:text-gold-400 transition">
+            Executive Brief
+          </button>
+          <button id="editModeBtn" onclick="toggleEditMode()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-gold-500/50 bg-navy-900 text-xs font-medium text-gold-400 hover:bg-gold-500 hover:text-navy-950 transition">
+            <span id="editDot" class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>
+            <span id="editBtnLabel">Edit Mode</span>
+          </button>
+          <a href="#contact" class="px-3.5 py-1.5 rounded bg-gold-500 text-navy-950 text-xs font-semibold hover:bg-gold-400 transition">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="bg-navy-950 border-b border-navy-800 py-14 lg:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Column -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex flex-wrap items-center gap-2 text-xs text-gold-400 font-medium tracking-wide uppercase">
+            <span>United Nations Simulation & Diplomacy · 2026</span>
+            <span class="text-slate-600">•</span>
+            <span class="text-slate-300" data-editable>Cimahi, Indonesia</span>
+          </div>
+
+          <div>
+            <h1 class="font-editorial text-4xl sm:text-5xl font-semibold tracking-tight text-white leading-tight" data-editable>
+              ANDIRA RAMADHAN JAYADWI
+            </h1>
+            <p class="mt-2 text-xs sm:text-sm font-medium tracking-wider text-gold-400 uppercase" data-editable>
+              Student | IMUN Student Ambassador | Youth Engagement
+            </p>
+          </div>
+
+          <blockquote class="border-l-2 border-gold-500 pl-4 py-0.5 text-lg sm:text-xl font-editorial italic text-slate-200" data-editable>
+            "Connecting ideas. Exploring perspectives. Inspiring positive change."
+          </blockquote>
+
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl" data-editable>
+            Building connections, exploring global perspectives and contributing to youth-led initiatives.
+          </p>
+
+          <p class="text-xs text-slate-400">
+            IMUN 2026 Student Ambassador · Independent youth memberships & educational UN simulations
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#about" class="px-5 py-2.5 rounded bg-gold-500 text-navy-950 text-xs font-semibold uppercase tracking-wider hover:bg-gold-400 transition">
+              Explore My Profile
+            </a>
+            <a href="#contact" class="px-5 py-2.5 rounded border border-navy-700 text-slate-200 text-xs font-semibold uppercase tracking-wider hover:border-gold-400 hover:text-gold-400 transition">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Student Ambassador Profile Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-navy-900 border border-navy-800 rounded-lg p-6">
+            <div class="flex items-center gap-4 border-b border-navy-800 pb-5">
+              <div class="w-20 h-24 rounded overflow-hidden border border-gold-500/60 bg-navy-950 shrink-0">
+                <img
+                  src="/static/itb.jpg"
+                  alt="Andira Ramadhan Jayadwi"
+                  class="w-full h-full object-cover object-[42%_65%]"
+                />
+              </div>
+              <div>
+                <h2 class="font-editorial text-2xl font-semibold text-white leading-snug" data-editable>Student Ambassador</h2>
+                <p class="text-xs font-semibold tracking-widest uppercase text-gold-400 mt-1" data-editable>IMUN · 2026</p>
+                <p class="text-xs text-slate-400 mt-1.5" data-editable>Andira Ramadhan Jayadwi · Cimahi, Indonesia</p>
+              </div>
+            </div>
+
+            <!-- Metrics Grid -->
+            <div class="grid grid-cols-2 gap-3 my-5">
+              <div class="p-3 rounded bg-navy-950 border border-navy-800">
+                <div class="text-[11px] text-slate-400">Role Status</div>
+                <div class="text-xs sm:text-sm font-semibold text-white mt-0.5">Student Ambassador</div>
+                <div class="text-[11px] text-gold-400 mt-0.5">IMUN · 2026</div>
+              </div>
+              <div class="p-3 rounded bg-navy-950 border border-navy-800">
+                <div class="text-[11px] text-slate-400">Affiliations</div>
+                <div class="text-xs sm:text-sm font-semibold text-white mt-0.5">3 Active</div>
+                <div class="text-[11px] text-gold-400 mt-0.5">Youth Networks (2026)</div>
+              </div>
+              <div class="p-3 rounded bg-navy-950 border border-navy-800">
+                <div class="text-[11px] text-slate-400">Base</div>
+                <div class="text-xs sm:text-sm font-semibold text-white mt-0.5">Cimahi, ID</div>
+                <div class="text-[11px] text-slate-400 mt-0.5">Local Roots, Global Outlook</div>
+              </div>
+              <div class="p-3 rounded bg-navy-950 border border-navy-800">
+                <div class="text-[11px] text-slate-400">UN Global Goals</div>
+                <div class="text-xs sm:text-sm font-semibold text-white mt-0.5">SDG 4 & 17</div>
+                <div class="text-[11px] text-slate-400 mt-0.5">Education & Partnerships</div>
+              </div>
+            </div>
+
+            <!-- Accredited Platforms with Badges -->
+            <div class="pt-4 border-t border-navy-800">
+              <div class="text-[10px] uppercase tracking-wider text-slate-400 mb-2.5">Accredited Youth Networks & Partner Platforms:</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-navy-950 border border-navy-800 text-[11px] text-slate-200">
+                  <img src="/static/imun.jpg" alt="IMUN" class="w-4 h-4 rounded-sm object-cover" />
+                  IMUN 2026
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-navy-950 border border-navy-800 text-[11px] text-slate-200">
+                  <img src="/static/asean.jpg" alt="ASEAN" class="w-4 h-4 rounded-full object-cover" />
+                  ASEAN Youth Org
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-navy-950 border border-navy-800 text-[11px] text-slate-200">
+                  <img src="/static/unicef.jpg" alt="YuWaah UNICEF" class="w-4 h-4 rounded-full object-cover bg-white" />
+                  YuWaah UNICEF
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-navy-950 border border-navy-800 text-[11px] text-slate-200">
+                  <img src="/static/5439f950-761a-4bd5-b791-fd0abfb8640d.jpg" alt="U-Report" class="w-4 h-4 rounded-sm object-cover bg-white" />
+                  U-Report
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-16 lg:py-20 bg-navy-900 border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Personal Narrative & UN Youth Alignment</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1" data-editable>About Andira Ramadhan Jayadwi</h2>
+            <p class="text-sm sm:text-base font-medium text-slate-300 mt-2" data-editable>
+              Bridging regional educational realities with multilateral global leadership from Cimahi, Indonesia to the international stage.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-slate-300 text-sm leading-relaxed" data-editable>
+            <p>
+              Hailing from the academic and cultural community of Cimahi, West Java, Indonesia, I am a dedicated student and youth advocate invested in the dynamics of international relations, United Nations multilateralism, and global diplomacy. My journey is shaped by an inquisitive mindset—a drive to understand how multilateral dialogue, community resilience, and youth empowerment converge to address the defining challenges of our era.
+            </p>
+            <p>
+              From academic speech forums to representing youth perspectives across international Model United Nations circuits in 2026, I seek spaces where constructive debate bridges diverse viewpoints. As an IMUN Student Ambassador and active member of international youth platforms, I facilitate diplomatic dialogue, mentor emerging student delegates in UN rules of procedure, and support participatory learning across cross-cultural spheres.
+            </p>
+            <p>
+              Guided by the principles of the United Nations Charter and the UN Youth2030 Strategy, I believe diplomacy is a daily discipline of active listening, ethical inquiry, and collaborative problem-solving. My goal is to deepen my scholarship in global governance, international law, and public policy while translating international frameworks into practical community progress.
+            </p>
+          </div>
+
+          <div class="bg-navy-950 rounded-lg p-5 border-l-2 border-gold-500">
+            <div class="text-[11px] uppercase tracking-widest text-gold-400 font-semibold mb-1.5">Guiding Ethos</div>
+            <p class="font-editorial italic text-lg text-slate-100" data-editable>
+              "Diplomacy begins where assumptions end—through earnest listening, factual rigor, and mutual respect for sovereign stories."
+            </p>
+            <div class="text-xs text-slate-400 mt-2">— Andira Ramadhan Jayadwi · Cimahi, Indonesia</div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <button onclick="openBriefModal()" class="px-4 py-2 rounded bg-gold-500 text-navy-950 text-xs font-semibold uppercase tracking-wider hover:bg-gold-400 transition">
+              View Full Diplomatic Profile
+            </button>
+            <a href="#experience" class="px-4 py-2 rounded border border-navy-700 text-slate-200 text-xs font-semibold uppercase tracking-wider hover:border-gold-400 hover:text-gold-400 transition">
+              Inspect Ambassador Tenure
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="bg-navy-950 rounded-lg border border-navy-800 p-6">
+            <h3 class="font-editorial text-2xl font-semibold text-white mb-4">Core Tenets & Commitments</h3>
+            <div class="space-y-4">
+              <div class="border-b border-navy-800 pb-3">
+                <div class="text-xs font-semibold text-gold-400">01. Multilateral Engagement & UN Charter</div>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Belief in structured dialogue, consensus-building, sovereign equality, and peaceful resolution of international disputes.</p>
+              </div>
+              <div class="border-b border-navy-800 pb-3">
+                <div class="text-xs font-semibold text-gold-400">02. Youth Civic Agency (UN Youth2030)</div>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Empowering young people not as passive beneficiaries, but as proactive co-architects of policy, education, and SDG progress.</p>
+              </div>
+              <div class="border-b border-navy-800 pb-3">
+                <div class="text-xs font-semibold text-gold-400">03. Ethical Leadership & Human Dignity</div>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Leading with integrity, empathetic inquiry, and an unwavering commitment to facts, international human rights, and equity.</p>
+              </div>
+              <div>
+                <div class="text-xs font-semibold text-gold-400">04. Continuous Scholarship in Global Affairs</div>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Pursuing rigorous understanding of international law, diplomatic history, and the 2030 Sustainable Development Goals.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-navy-950 rounded-lg border border-navy-800 p-6">
+            <h3 class="font-editorial text-2xl font-semibold text-white mb-3.5">Fields of In-Depth Inquiry</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">International Law & Treaties</span>
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">UN Charter / Multilateralism</span>
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">Indo-Pacific & Southeast Asian Affairs</span>
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">ASEAN / Regional Integration</span>
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">Youth Civic Representation</span>
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">YuWaah / Community Skilling</span>
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">Model UN Parliamentary Procedure</span>
+              <span class="px-2.5 py-1 rounded bg-navy-900 border border-navy-800 text-slate-200 text-xs">Debate & Resolution Craft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="py-16 lg:py-20 bg-navy-950 border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Ambassadorial & Civic Record</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1">Leadership Experience</h2>
+        <p class="text-slate-400 text-sm mt-2">
+          Spearheading student outreach, conducting MUN procedure orientations, and participating in cross-border youth summits.
+        </p>
+      </div>
+
+      <div class="space-y-6">
+        <!-- Exp 01 -->
+        <div class="rounded-lg border border-navy-800 bg-navy-900 p-6 sm:p-7">
+          <div class="flex flex-wrap items-start justify-between gap-4 border-b border-navy-800 pb-4">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-gold-400">01. Ambassadorial Leadership</div>
+              <h3 class="font-editorial text-2xl font-semibold text-white mt-1">IMUN Student Ambassador</h3>
+              <div class="text-sm text-slate-300">International Model United Nations (IMUN)</div>
+            </div>
+            <div class="text-left sm:text-right">
+              <span class="inline-block px-3 py-1 rounded bg-navy-950 border border-gold-500/40 text-gold-400 text-xs font-semibold">2026 – Present</span>
+              <div class="text-xs text-slate-400 mt-1">International / Hybrid (Cimahi, Indonesia & Global)</div>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+            Appointed in 2026 to represent and advocate for International Model United Nations across academic circles in Cimahi, West Java, and across Indonesia, encouraging student participation in diplomatic UN simulations.
+          </p>
+
+          <div class="mt-4">
+            <div class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-2">Core Ambassadorial Responsibilities & Outputs:</div>
+            <ul class="grid sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-300">
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Conducting outreach campaigns to educate high school and university students about UN rules of procedure.</li>
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Assisting delegates in draft resolution writing, caucus negotiation, and country position paper preparations.</li>
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Liaising with international coordinators to organize delegate delegations for global 2026 conferences.</li>
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Fostering an inclusive environment where first-time delegates gain confidence in UN-style public discourse.</li>
+            </ul>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-navy-800 flex flex-wrap items-center gap-2">
+            <span class="text-xs text-slate-400 mr-1">Diplomatic Competencies:</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">UN Rules of Procedure</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Diplomatic Protocol</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Public Speaking</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Community Outreach</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Youth Mentorship</span>
+          </div>
+        </div>
+
+        <!-- Exp 02 -->
+        <div class="rounded-lg border border-navy-800 bg-navy-900 p-6 sm:p-7">
+          <div class="flex flex-wrap items-start justify-between gap-4 border-b border-navy-800 pb-4">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-gold-400">02. Civic & Youth Engagement</div>
+              <h3 class="font-editorial text-2xl font-semibold text-white mt-1">Youth Member & Engagement Advocate</h3>
+              <div class="text-sm text-slate-300">UNICEF YuWaah / U-Report Youth Initiative</div>
+            </div>
+            <div class="text-left sm:text-right">
+              <span class="inline-block px-3 py-1 rounded bg-navy-950 border border-gold-500/40 text-gold-400 text-xs font-semibold">2026 – Present</span>
+              <div class="text-xs text-slate-400 mt-1">Cimahi, Indonesia & Global Network</div>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+            Contributing to youth-centric dialogue focused on bridging education gaps, civic awareness, and leadership pathways for emerging changemakers in 2026.
+          </p>
+
+          <div class="mt-4">
+            <div class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-2">Core Ambassadorial Responsibilities & Outputs:</div>
+            <ul class="grid sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-300">
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Participating in regional youth consultation circles to share insights on grassroots educational challenges.</li>
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Amplifying youth-driven social innovation campaigns and skill-building opportunities through digital networks.</li>
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Collaborating with fellow youth advocates on sustainable community awareness initiatives aligned with SDG 4.</li>
+            </ul>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-navy-800 flex flex-wrap items-center gap-2">
+            <span class="text-xs text-slate-400 mr-1">Diplomatic Competencies:</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Youth Advocacy</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Community Organizing</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">SDG 4 Advocacy</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Stakeholder Communication</span>
+          </div>
+        </div>
+
+        <!-- Exp 03 -->
+        <div class="rounded-lg border border-navy-800 bg-navy-900 p-6 sm:p-7">
+          <div class="flex flex-wrap items-start justify-between gap-4 border-b border-navy-800 pb-4">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-gold-400">03. International Youth Collaboration</div>
+              <h3 class="font-editorial text-2xl font-semibold text-white mt-1">Active Member & Cultural Dialogue Participant</h3>
+              <div class="text-sm text-slate-300">ASEAN Youth Organization (AYO)</div>
+            </div>
+            <div class="text-left sm:text-right">
+              <span class="inline-block px-3 py-1 rounded bg-navy-950 border border-gold-500/40 text-gold-400 text-xs font-semibold">2026 – Present</span>
+              <div class="text-xs text-slate-400 mt-1">Regional / Southeast Asia & Partner Nations</div>
+            </div>
+          </div>
+
+          <p class="text-sm text-slate-300 mt-4 leading-relaxed">
+            Engaged in 2026 cross-border youth dialogue programs, examining geopolitical issues, ASEAN community blueprints, and youth-led climate initiatives.
+          </p>
+
+          <div class="mt-4">
+            <div class="text-xs font-semibold uppercase tracking-wider text-slate-200 mb-2">Core Ambassadorial Responsibilities & Outputs:</div>
+            <ul class="grid sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-300">
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Attending virtual roundtable conferences and expert-led panels on Asia-Pacific regional cooperation.</li>
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Exchanging perspectives on youth policy with delegates from Indonesia, Malaysia, Singapore, and beyond.</li>
+              <li class="flex items-start gap-2"><span class="text-gold-400">▪</span> Synthesizing collaborative key takeaways for student awareness forums.</li>
+            </ul>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-navy-800 flex flex-wrap items-center gap-2">
+            <span class="text-xs text-slate-400 mr-1">Diplomatic Competencies:</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Cross-Cultural Diplomacy</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Policy Analysis</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">International Affairs</span>
+            <span class="px-2.5 py-0.5 rounded bg-navy-950 border border-navy-800 text-xs text-slate-200">Collaborative Problem-Solving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFFILIATIONS SECTION -->
+  <section id="affiliations" class="py-16 lg:py-20 bg-navy-900 border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-6">
+        <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Official Institutional Badges & Affiliations</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1">Memberships & Affiliations</h2>
+        <p class="text-slate-400 text-sm mt-2">
+          Representing youth perspectives across international Model UN circuits, regional Asian forums, and grassroots youth development platforms in 2026.
+        </p>
+      </div>
+
+      <div class="mb-8 p-4 rounded-lg bg-navy-950 border border-gold-500/30 text-xs text-slate-300 leading-relaxed">
+        <span class="font-semibold uppercase tracking-wider text-gold-400 block mb-1">Institutional Status & Transparency Note</span>
+        These affiliations represent official independent youth appointments, student ambassadorships, and participant memberships within recognized youth networks. They are distinguished from career diplomatic postings or institutional staff employment at the United Nations Secretariat, UNICEF, or ASEAN bodies.
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+        <!-- Card 1: IMUN -->
+        <div class="bg-navy-950 rounded-lg border border-navy-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2 py-0.5 rounded bg-navy-900 border border-gold-500/40 text-gold-400 text-[10px] font-semibold">2026 Active Appointment</span>
+              <span class="text-[11px] text-slate-400">UN Simulation Platform</span>
+            </div>
+            <div class="flex items-center gap-3.5 mb-3">
+              <img src="/static/imun.jpg" alt="International Model United Nations Logo" class="w-12 h-12 rounded-lg object-cover border border-navy-700 shrink-0" />
+              <div>
+                <h3 class="font-editorial text-xl font-semibold text-white leading-snug">International Model United Nations</h3>
+                <div class="text-xs font-medium text-gold-400 uppercase tracking-wide mt-0.5">Student Ambassador & Member</div>
+              </div>
+            </div>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Serving as an official 2026 Student Ambassador for International Model United Nations, promoting United Nations procedure, multilateral diplomatic debate, and student engagement in global affairs across academic communities.
+            </p>
+            <div class="mt-4">
+              <div class="text-xs font-semibold text-white mb-2">Key Engagements</div>
+              <ul class="space-y-1.5 text-xs text-slate-400">
+                <li>• Facilitating student delegate onboarding and regional outreach for 2026 IMUN international conferences.</li>
+                <li>• Promoting United Nations General Assembly and Security Council parliamentary procedure standards.</li>
+                <li>• Representing grassroots youth perspectives in committee simulations addressing global security, climate action, and SDG 4 education.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-navy-800">
+            <p class="text-[11px] text-slate-500 italic mb-3">Independent youth membership & student ambassador appointment; not an official United Nations staff employment.</p>
+            <a href="https://www.internationalmun.org" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-2 px-4 rounded border border-navy-700 text-slate-200 text-xs font-medium hover:border-gold-400 hover:text-gold-400 transition">
+              Visit Organization Platform ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: ASEAN -->
+        <div class="bg-navy-950 rounded-lg border border-navy-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2 py-0.5 rounded bg-navy-900 border border-gold-500/40 text-gold-400 text-[10px] font-semibold">2026 Active Member</span>
+              <span class="text-[11px] text-slate-400">Regional Youth Platform</span>
+            </div>
+            <div class="flex items-center gap-3.5 mb-3">
+              <img src="/static/asean.jpg" alt="ASEAN Youth Organization Logo" class="w-12 h-12 rounded-full object-cover border border-navy-700 shrink-0" />
+              <div>
+                <h3 class="font-editorial text-xl font-semibold text-white leading-snug">ASEAN Youth Organization</h3>
+                <div class="text-xs font-medium text-gold-400 uppercase tracking-wide mt-0.5">Youth Member</div>
+              </div>
+            </div>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Engaged as an active 2026 member within the ASEAN Youth Organization ecosystem, fostering cross-cultural understanding, youth networking, and dialogue on sustainable regional development across Southeast Asia and partner nations.
+            </p>
+            <div class="mt-4">
+              <div class="text-xs font-semibold text-white mb-2">Key Engagements</div>
+              <ul class="space-y-1.5 text-xs text-slate-400">
+                <li>• Participating in international youth webinars, cultural exchange dialogues, and educational forums.</li>
+                <li>• Contributing to discussions on regional integration, youth employment skills, and community resilience.</li>
+                <li>• Building ties between Indonesian youth advocates and wider Southeast Asian youth initiatives.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-navy-800">
+            <p class="text-[11px] text-slate-500 italic mb-3">Independent youth organization membership; distinct from official ASEAN Secretariat institutional employment.</p>
+            <a href="https://aseanyouth.net" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-2 px-4 rounded border border-navy-700 text-slate-200 text-xs font-medium hover:border-gold-400 hover:text-gold-400 transition">
+              Visit Organization Platform ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: UNICEF YuWaah & U-Report -->
+        <div class="bg-navy-950 rounded-lg border border-navy-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-2 py-0.5 rounded bg-navy-900 border border-gold-500/40 text-gold-400 text-[10px] font-semibold">2026 Active Member</span>
+              <span class="text-[11px] text-slate-400">UNICEF-Supported Initiative</span>
+            </div>
+            <div class="flex items-center gap-3 mb-3">
+              <div class="flex -space-x-2 shrink-0">
+                <img src="/static/unicef.jpg" alt="YuWaah UNICEF Logo" class="w-11 h-11 rounded-lg object-contain bg-white p-0.5 border border-navy-700" />
+                <img src="/static/5439f950-761a-4bd5-b791-fd0abfb8640d.jpg" alt="U-Report by UNICEF Logo" class="w-11 h-11 rounded-lg object-contain bg-white p-0.5 border border-navy-700" />
+              </div>
+              <div>
+                <h3 class="font-editorial text-xl font-semibold text-white leading-snug">UNICEF YuWaah & U-Report</h3>
+                <div class="text-xs font-medium text-gold-400 uppercase tracking-wide mt-0.5">Youth Member</div>
+              </div>
+            </div>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Active 2026 member within UNICEF's YuWaah & U-Report initiative, global platforms dedicated to youth empowerment, civic participation, skilling, and leadership development.
+            </p>
+            <div class="mt-4">
+              <div class="text-xs font-semibold text-white mb-2">Key Engagements</div>
+              <ul class="space-y-1.5 text-xs text-slate-400">
+                <li>• Engaging in youth-led consultations and U-Report community polls aligned with UNICEF priorities.</li>
+                <li>• Promoting equal access to educational resources and 21st-century leadership capabilities for peers.</li>
+                <li>• Advocating for constructive youth participation in local governance and community development programs.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-navy-800">
+            <p class="text-[11px] text-slate-500 italic mb-3">Independent youth participant & member; distinct from official UNICEF agency employment.</p>
+            <a href="https://www.unicef.org" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-2 px-4 rounded border border-navy-700 text-slate-200 text-xs font-medium hover:border-gold-400 hover:text-gold-400 transition">
+              Visit Organization Platform ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 text-center text-xs text-slate-400">
+        Official Youth Affiliation Credentials — Authorized participant badges for IMUN, ASEAN Youth Organization, YuWaah, and U-Report by UNICEF
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <section id="achievements" class="py-16 lg:py-20 bg-navy-950 border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Citations, Credentials & Honors</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1">Achievements & Recognitions</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterHonours('all', this)" class="honour-tab px-3.5 py-1.5 rounded text-xs font-semibold bg-gold-500 text-navy-950">All Honours</button>
+          <button onclick="filterHonours('mun', this)" class="honour-tab px-3.5 py-1.5 rounded text-xs font-medium bg-navy-900 border border-navy-800 text-slate-300 hover:border-gold-400">Diplomacy & MUN</button>
+          <button onclick="filterHonours('youth', this)" class="honour-tab px-3.5 py-1.5 rounded text-xs font-medium bg-navy-900 border border-navy-800 text-slate-300 hover:border-gold-400">Youth Leadership</button>
+          <button onclick="filterHonours('cert', this)" class="honour-tab px-3.5 py-1.5 rounded text-xs font-medium bg-navy-900 border border-navy-800 text-slate-300 hover:border-gold-400">Certificates & Credentials</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="honoursGrid">
+        <!-- Honour 1 -->
+        <div data-cat="mun cert" class="honour-card bg-navy-900 border border-navy-800 rounded-lg p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-gold-400 font-medium mb-2">
+              <span>International Model United Nations</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white">IMUN Student Ambassador Credential</h3>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Conferred official ambassador status in 2026 for demonstrated leadership, diplomatic acumen, and commitment to fostering youth engagement in international Model United Nations conferences.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800 flex items-center justify-between">
+            <span class="font-mono text-xs text-gold-400">IMUN-AMB-2026-ARJ</span>
+            <button onclick="inspectCredential('IMUN Student Ambassador Credential', 'IMUN-AMB-2026-ARJ', 'International Model United Nations · 2026', 'Official 2026 ambassadorial appointment representing Andira Ramadhan Jayadwi across academic and diplomatic youth forums.')" class="text-xs font-medium text-white underline decoration-gold-500 hover:text-gold-400">Inspect</button>
+          </div>
+        </div>
+
+        <!-- Honour 2 -->
+        <div data-cat="mun" class="honour-card bg-navy-900 border border-navy-800 rounded-lg p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-gold-400 font-medium mb-2">
+              <span>Model United Nations Conference Circuit</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white">Outstanding Youth Delegate Commendation</h3>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Recognized in 2026 for articulate debate, rigorous research on sovereign foreign policy, and consensus-building leadership during simulated UN committee assemblies.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800 flex items-center justify-between">
+            <span class="text-xs text-emerald-400 font-medium">✓ Verified Citation</span>
+            <button onclick="inspectCredential('Outstanding Youth Delegate Commendation', 'Verified Citation', 'Model United Nations Conference Circuit · 2026', 'Awarded for excellence in parliamentary procedure, draft resolution negotiation, and diplomatic rhetoric.')" class="text-xs font-medium text-white underline decoration-gold-500 hover:text-gold-400">Inspect</button>
+          </div>
+        </div>
+
+        <!-- Honour 3 -->
+        <div data-cat="youth cert" class="honour-card bg-navy-900 border border-navy-800 rounded-lg p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-gold-400 font-medium mb-2">
+              <span>ASEAN Youth Organization (AYO)</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white">ASEAN Youth Organization Active Member Recognition</h3>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Awarded 2026 membership recognition for active engagement in international youth dialogues, cross-border collaborative discussions, and community-building seminars.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800 flex items-center justify-between">
+            <span class="text-xs text-emerald-400 font-medium">✓ Verified Citation</span>
+            <button onclick="inspectCredential('ASEAN Youth Organization Active Member Recognition', 'Verified Citation', 'ASEAN Youth Organization (AYO) · 2026', 'Recognized for cross-cultural engagement and policy dialogue across Southeast Asian youth initiatives.')" class="text-xs font-medium text-white underline decoration-gold-500 hover:text-gold-400">Inspect</button>
+          </div>
+        </div>
+
+        <!-- Honour 4 -->
+        <div data-cat="youth" class="honour-card bg-navy-900 border border-navy-800 rounded-lg p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-gold-400 font-medium mb-2">
+              <span>UNICEF YuWaah & U-Report</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white">UNICEF YuWaah Youth Engagement Citation</h3>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Honoured in 2026 for proactive participation in youth development advocacy, social change campaigns, and advancing youth voices in regional educational discussions.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800 flex items-center justify-between">
+            <span class="text-xs text-emerald-400 font-medium">✓ Verified Citation</span>
+            <button onclick="inspectCredential('UNICEF YuWaah Youth Engagement Citation', 'Verified Citation', 'UNICEF YuWaah & U-Report · 2026', 'Acknowledging grassroots civic engagement and SDG 4 educational empowerment advocacy.')" class="text-xs font-medium text-white underline decoration-gold-500 hover:text-gold-400">Inspect</button>
+          </div>
+        </div>
+
+        <!-- Honour 5 -->
+        <div data-cat="mun cert" class="honour-card bg-navy-900 border border-navy-800 rounded-lg p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-gold-400 font-medium mb-2">
+              <span>Academic Youth Leadership Forum</span>
+              <span>2025</span>
+            </div>
+            <h3 class="font-editorial text-xl font-semibold text-white">Certificate of Excellence in International Relations & Parliamentary Debate</h3>
+            <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+              Awarded for exceptional performance in parliamentary debate rounds, policy research, and oratorical presentation on contemporary global challenges.
+            </p>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800 flex items-center justify-between">
+            <span class="text-xs text-emerald-400 font-medium">✓ Verified Citation</span>
+            <button onclick="inspectCredential('Certificate of Excellence in International Relations & Parliamentary Debate', 'Verified Citation', 'Academic Youth Leadership Forum · 2025', 'Conferred for distinguished analytical rigor and parliamentary debate performance.')" class="text-xs font-medium text-white underline decoration-gold-500 hover:text-gold-400">Inspect</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL AFFAIRS SECTION -->
+  <section id="global-affairs" class="py-16 lg:py-20 bg-navy-900 border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-8">
+        <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">International Affairs & Diplomatic Inquiry</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1">Global Engagement & Vision</h2>
+        <p class="text-slate-400 text-sm mt-2">
+          Synthesizing geopolitical scholarship, parliamentary simulation, and youth-led SDG action into coherent advocacy.
+        </p>
+      </div>
+
+      <!-- MULTILATERAL DIPLOMACY BANNER -->
+      <div class="relative rounded-lg overflow-hidden border border-navy-800 mb-8 h-52 sm:h-64">
+        <img
+          src="/static/5eab61f7-fde7-409b-93e6-0119115cc6d6.jpg"
+          alt="United Nations Palais des Nations"
+          class="w-full h-full object-cover object-center opacity-80"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/45 to-transparent flex items-end p-6">
+          <div>
+            <span class="text-[10px] font-semibold uppercase tracking-widest text-gold-400">Multilateral Inspiration</span>
+            <p class="font-editorial text-lg sm:text-xl text-white mt-0.5">
+              United Nations Palais des Nations — Symbol of Sovereign Equality & Global Dialogue
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Pillar 01 -->
+        <div class="bg-navy-950 rounded-lg border border-navy-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-gold-400 mb-2">
+              <span>Pillar 01</span>
+              <span>Rule of Law & Sovereign Equality</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-white">United Nations Charter & Multilateralism</h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+              Examining how the United Nations system and multilateral treaties facilitate global peace, diplomatic equilibrium, and international cooperation across sovereign nations.
+            </p>
+            <div class="mt-4 pt-3 border-t border-navy-800">
+              <div class="text-xs font-semibold text-white mb-1.5">Core Sub-Disciplines:</div>
+              <ul class="text-xs text-slate-400 space-y-1">
+                <li>• UN Charter Chapter VI: Pacific Settlement of Disputes</li>
+                <li>• United Nations Security Council & GA Resolutions</li>
+                <li>• Vienna Convention on Diplomatic Relations</li>
+                <li>• UN Youth2030 Strategy for Global Engagement</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800">
+            <button onclick="inspectCredential('United Nations Charter & Multilateralism', 'Pillar 01 Thematic Brief', 'Global Engagement & Vision', 'Focuses on sovereign equality, peaceful dispute resolution under Chapter VI, and multilateral treaty frameworks empowering youth participation via UN Youth2030.')" class="text-xs font-semibold uppercase tracking-wider text-gold-400 hover:underline">Explore Thematic Brief →</button>
+          </div>
+        </div>
+
+        <!-- Pillar 02 -->
+        <div class="bg-navy-950 rounded-lg border border-navy-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-gold-400 mb-2">
+              <span>Pillar 02</span>
+              <span>Rigorous Simulation of Global Governance</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-white">Model United Nations & Parliamentary Procedure</h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+              Practicing the art of diplomacy through detailed research, position papers, formal caucusing, and balanced resolution drafting that mirrors real UN negotiations.
+            </p>
+            <div class="mt-4 pt-3 border-t border-navy-800">
+              <div class="text-xs font-semibold text-white mb-1.5">Core Sub-Disciplines:</div>
+              <ul class="text-xs text-slate-400 space-y-1">
+                <li>• UN Rules of Procedure (UNA-USA & HMUN Formats)</li>
+                <li>• Draft Resolutions, Working Papers & Amendments</li>
+                <li>• Consensus-Building & Moderated Caucusing</li>
+                <li>• Crisis Simulation & Multilateral Coalitions</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800">
+            <button onclick="inspectCredential('Model United Nations & Parliamentary Procedure', 'Pillar 02 Thematic Brief', 'Global Engagement & Vision', 'Dedicated to training delegates in formal rules of procedure, bloc negotiation, resolution drafting, and crisis diplomacy.')" class="text-xs font-semibold uppercase tracking-wider text-gold-400 hover:underline">Explore Thematic Brief →</button>
+          </div>
+        </div>
+
+        <!-- Pillar 03 -->
+        <div class="bg-navy-950 rounded-lg border border-navy-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-gold-400 mb-2">
+              <span>Pillar 03</span>
+              <span>From Grassroots Action to Global Summits</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-white">Youth Leadership & SDG 17 Partnerships</h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+              Mobilizing youth energy into organized civic participation, bridging local community challenges in Cimahi and Indonesia with international best practices and SDG frameworks.
+            </p>
+            <div class="mt-4 pt-3 border-t border-navy-800">
+              <div class="text-xs font-semibold text-white mb-1.5">Core Sub-Disciplines:</div>
+              <ul class="text-xs text-slate-400 space-y-1">
+                <li>• SDG 4: Equitable & Quality Education for All</li>
+                <li>• SDG 17: Partnerships for the Global Goals</li>
+                <li>• UNICEF YuWaah & Youth Skilling Programs</li>
+                <li>• Grassroots Student Mentorship & Civic Agency</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800">
+            <button onclick="inspectCredential('Youth Leadership & SDG 17 Partnerships', 'Pillar 03 Thematic Brief', 'Global Engagement & Vision', 'Connects local community educational advocacy in Indonesia with global Sustainable Development Goals 4 and 17.')" class="text-xs font-semibold uppercase tracking-wider text-gold-400 hover:underline">Explore Thematic Brief →</button>
+          </div>
+        </div>
+
+        <!-- Pillar 04 -->
+        <div class="bg-navy-950 rounded-lg border border-navy-800 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-gold-400 mb-2">
+              <span>Pillar 04</span>
+              <span>Cultivating Informed, Empathetic Citizens</span>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-white">Education, Public Discourse & Diplomatic Ethics</h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+              Advocating for critical thinking, ethical communication, media literacy, and accessible platforms where young scholars can refine their diplomatic voices.
+            </p>
+            <div class="mt-4 pt-3 border-t border-navy-800">
+              <div class="text-xs font-semibold text-white mb-1.5">Core Sub-Disciplines:</div>
+              <ul class="text-xs text-slate-400 space-y-1">
+                <li>• Oratory & Multilateral Rhetorical Strategy</li>
+                <li>• Critical Fact Analysis & Fact-Based Policy</li>
+                <li>• Educational Accessibility Across Indonesian Regions</li>
+                <li>• Cross-Cultural Dialogue & Peaceful Coexistence</li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5 pt-3 border-t border-navy-800">
+            <button onclick="inspectCredential('Education, Public Discourse & Diplomatic Ethics', 'Pillar 04 Thematic Brief', 'Global Engagement & Vision', 'Champions evidence-based policy analysis, media literacy, and inclusive public speaking platforms for emerging scholars.')" class="text-xs font-semibold uppercase tracking-wider text-gold-400 hover:underline">Explore Thematic Brief →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="py-16 lg:py-20 bg-navy-950 border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Visual Archive & Diplomatic Moments</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1">Curated Gallery</h2>
+          <p class="text-slate-400 text-xs sm:text-sm mt-1">Photographs from conference assemblies, formal credentials, diplomatic dialogues, and ambassadorial engagements.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterGallery('all', this)" class="gal-tab px-3.5 py-1.5 rounded text-xs font-semibold bg-gold-500 text-navy-950">All Media</button>
+          <button onclick="filterGallery('conferences', this)" class="gal-tab px-3.5 py-1.5 rounded text-xs font-medium bg-navy-900 border border-navy-800 text-slate-300 hover:border-gold-400">Conferences & MUNs</button>
+          <button onclick="filterGallery('portraits', this)" class="gal-tab px-3.5 py-1.5 rounded text-xs font-medium bg-navy-900 border border-navy-800 text-slate-300 hover:border-gold-400">Portraits</button>
+          <button onclick="filterGallery('certificates', this)" class="gal-tab px-3.5 py-1.5 rounded text-xs font-medium bg-navy-900 border border-navy-800 text-slate-300 hover:border-gold-400">Credentials</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="galleryGrid">
+        <!-- Item 1: User Portrait -->
+        <div data-media="portraits" class="gal-card rounded-lg overflow-hidden border border-navy-800 bg-navy-900">
+          <div class="aspect-[4/3] bg-navy-950 relative overflow-hidden">
+            <img
+              src="/static/itb.jpg"
+              alt="Official Student Ambassador Portrait"
+              class="w-full h-full object-cover object-[42%_65%]"
+            />
+            <span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-navy-950/90 border border-navy-800 text-gold-400 text-[10px] font-semibold uppercase tracking-wider">portraits</span>
+          </div>
+          <div class="p-5">
+            <div class="text-xs text-gold-400 font-medium">Bandung & Cimahi, Indonesia · 2026</div>
+            <h3 class="font-editorial text-xl font-semibold text-white mt-1">Official Student Ambassador Portrait</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Academic campus portrait of Andira Ramadhan Jayadwi, 2026 IMUN Student Ambassador and youth engagement advocate.</p>
+          </div>
+        </div>
+
+        <!-- Item 2: IMUN Official Credential Badge -->
+        <div data-media="certificates" class="gal-card rounded-lg overflow-hidden border border-navy-800 bg-navy-900">
+          <div class="aspect-[4/3] bg-navy-950 relative overflow-hidden">
+            <img src="/static/imun.jpg" alt="International Model United Nations Official Affiliation" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-navy-950/90 border border-navy-800 text-gold-400 text-[10px] font-semibold uppercase tracking-wider">credentials</span>
+          </div>
+          <div class="p-5">
+            <div class="text-xs text-gold-400 font-medium">IMUN Global Secretariat · 2026</div>
+            <h3 class="font-editorial text-xl font-semibold text-white mt-1">International Model United Nations</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Official 2026 Student Ambassador network badge representing multilateral diplomacy and UN simulation leadership.</p>
+          </div>
+        </div>
+
+        <!-- Item 3: ASEAN Youth Organization Badge -->
+        <div data-media="certificates" class="gal-card rounded-lg overflow-hidden border border-navy-800 bg-navy-900">
+          <div class="aspect-[4/3] bg-navy-950 relative overflow-hidden flex items-center justify-center p-4">
+            <img src="/static/asean.jpg" alt="ASEAN Youth Organization Official Affiliation" class="max-h-full max-w-full object-contain" />
+            <span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-navy-950/90 border border-navy-800 text-gold-400 text-[10px] font-semibold uppercase tracking-wider">credentials</span>
+          </div>
+          <div class="p-5">
+            <div class="text-xs text-gold-400 font-medium">Southeast Asia Regional Network · 2026</div>
+            <h3 class="font-editorial text-xl font-semibold text-white mt-1">ASEAN Youth Organization (AYO)</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Official active membership emblem fostering regional youth cooperation across Southeast Asia.</p>
+          </div>
+        </div>
+
+        <!-- Item 4: UNICEF YuWaah Badge -->
+        <div data-media="certificates" class="gal-card rounded-lg overflow-hidden border border-navy-800 bg-navy-900">
+          <div class="aspect-[4/3] bg-white relative overflow-hidden flex items-center justify-center p-4">
+            <img src="/static/unicef.jpg" alt="UNICEF YuWaah Generation Unlimited" class="max-h-full max-w-full object-contain" />
+            <span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-navy-950/90 border border-navy-800 text-gold-400 text-[10px] font-semibold uppercase tracking-wider">credentials</span>
+          </div>
+          <div class="p-5">
+            <div class="text-xs text-gold-400 font-medium">UNICEF Generation Unlimited · 2026</div>
+            <h3 class="font-editorial text-xl font-semibold text-white mt-1">YuWaah! Generation Unlimited — UNICEF</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Official youth engagement credential advancing SDG 4 equitable education and youth skilling.</p>
+          </div>
+        </div>
+
+        <!-- Item 5: U-Report by UNICEF Badge -->
+        <div data-media="certificates" class="gal-card rounded-lg overflow-hidden border border-navy-800 bg-navy-900">
+          <div class="aspect-[4/3] bg-white relative overflow-hidden flex items-center justify-center p-4">
+            <img src="/static/5439f950-761a-4bd5-b791-fd0abfb8640d.jpg" alt="U-Report by UNICEF" class="max-h-full max-w-full object-contain" />
+            <span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-navy-950/90 border border-navy-800 text-gold-400 text-[10px] font-semibold uppercase tracking-wider">credentials</span>
+          </div>
+          <div class="p-5">
+            <div class="text-xs text-gold-400 font-medium">UNICEF Global Civic Platform · 2026</div>
+            <h3 class="font-editorial text-xl font-semibold text-white mt-1">U-Report by UNICEF</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Official participant badge amplifying grassroots youth voices and community policy consultations.</p>
+          </div>
+        </div>
+
+        <!-- Item 6: Conference Plenary -->
+        <div data-media="conferences" class="gal-card rounded-lg overflow-hidden border border-navy-800 bg-navy-900">
+          <div class="aspect-[4/3] bg-navy-950 relative overflow-hidden">
+            <img src="/static/gedung diplomat.jpg" alt="International Model UN Plenary Assembly" class="w-full h-full object-cover" />
+            <span class="absolute top-3 left-3 px-2 py-0.5 rounded bg-navy-950/90 border border-navy-800 text-gold-400 text-[10px] font-semibold uppercase tracking-wider">conferences</span>
+          </div>
+          <div class="p-5">
+            <div class="text-xs text-gold-400 font-medium">International Plenary Chamber · 2026</div>
+            <h3 class="font-editorial text-xl font-semibold text-white mt-1">International Model UN Plenary Assembly</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Diplomatic delegations convened for multilateral parliamentary debates and 2026 draft resolution voting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-16 lg:py-20 bg-navy-900 border-b border-navy-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-semibold uppercase tracking-widest text-gold-400">Diplomatic Inquiries & Collaboration</span>
+        <h2 class="font-editorial text-3xl sm:text-4xl font-semibold text-white mt-1">Get in Touch</h2>
+        <p class="text-slate-400 text-sm mt-2">
+          Welcoming invitations for youth summits, Model UN delegate mentorship, conference speaking, and collaborative educational initiatives.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8">
+        <!-- Direct Channels -->
+        <div class="lg:col-span-5 space-y-4">
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Whether you represent a student delegation, an academic institution, or an international youth forum, I welcome thoughtful dialogues and constructive partnerships.
+          </p>
+
+          <div class="p-4 rounded-lg bg-navy-950 border border-navy-800">
+            <div class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Location & Base</div>
+            <div class="text-sm font-semibold text-white mt-1">Cimahi, Indonesia</div>
+            <div class="text-xs text-slate-400 mt-0.5" id="wibClock">Indonesia Standard Time (WIB)</div>
+          </div>
+
+          <div class="p-4 rounded-lg bg-navy-950 border border-navy-800">
+            <div class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Official Inquiries Email</div>
+            <div class="text-sm font-semibold text-white mt-1 break-all" id="emailText">andira123467@gmail.com</div>
+            <button onclick="copyEmail()" id="copyEmailBtn" class="mt-2.5 inline-flex items-center px-3 py-1 rounded bg-navy-900 border border-navy-700 hover:border-gold-400 hover:text-gold-400 text-xs font-medium text-slate-200 transition">
+              Copy email address
+            </button>
+          </div>
+
+          <div class="p-4 rounded-lg bg-navy-950 border border-navy-800">
+            <div class="text-[11px] uppercase tracking-wider text-gold-400 font-semibold">Instagram Profile</div>
+            <a href="https://instagram.com/andy" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-white hover:text-gold-400 mt-1 inline-block">@andy</a>
+            <div class="text-xs text-slate-400 mt-0.5">Direct youth activities & conference updates</div>
+          </div>
+
+          <div class="p-4 rounded-lg bg-navy-950 border-l-2 border-gold-500">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-gold-400 mb-1">Commitment to Service</div>
+            <p class="text-xs italic text-slate-300 leading-relaxed">
+              "Every conversation across borders fosters understanding. I endeavor to reply to all educational, ambassadorial, and MUN inquiries promptly."
+            </p>
+          </div>
+        </div>
+
+        <!-- Diplomatic Dispatch Form -->
+        <div class="lg:col-span-7">
+          <form onsubmit="handleDispatch(event)" class="bg-navy-950 border border-navy-800 rounded-lg p-6 sm:p-7 space-y-4">
+            <div>
+              <h3 class="font-editorial text-2xl font-semibold text-white">Send a Diplomatic Note</h3>
+              <p class="text-xs text-slate-400 mt-0.5">Complete the dispatch below to initiate correspondence.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">Full Name *</label>
+                <input type="text" id="senderName" required placeholder="Your full name or delegation" class="w-full px-3.5 py-2 rounded bg-navy-900 border border-navy-800 text-sm text-white focus:outline-none focus:border-gold-400">
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5">Your Email Address *</label>
+                <input type="email" id="senderEmail" required placeholder="delegate@organization.org" class="w-full px-3.5 py-2 rounded bg-navy-900 border border-navy-800 text-sm text-white focus:outline-none focus:border-gold-400">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">Inquiry Category / Topic *</label>
+              <select id="inquiryTopic" required class="w-full px-3.5 py-2 rounded bg-navy-900 border border-navy-800 text-sm text-white focus:outline-none focus:border-gold-400">
+                <option value="International MUN / Conference Invitation">International MUN / Conference Invitation</option>
+                <option value="IMUN Student Ambassador Engagement">IMUN Student Ambassador Engagement</option>
+                <option value="UNICEF YuWaah / Youth Initiative Discussion">UNICEF YuWaah / Youth Initiative Discussion</option>
+                <option value="ASEAN Youth Collaboration">ASEAN Youth Collaboration</option>
+                <option value="Panel Discussion / Speaking Opportunity">Panel Discussion / Speaking Opportunity</option>
+                <option value="General Academic & Diplomatic Inquiry">General Academic & Diplomatic Inquiry</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-slate-300 mb-1.5">Message / Collaboration Dispatch *</label>
+              <textarea id="dispatchMsg" rows="4" required placeholder="Outline your conference details, partnership scope, or academic inquiry..." class="w-full px-3.5 py-2 rounded bg-navy-900 border border-navy-800 text-sm text-white focus:outline-none focus:border-gold-400"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-2.5 px-6 rounded bg-gold-500 text-navy-950 text-xs font-semibold uppercase tracking-wider hover:bg-gold-400 transition">
+              Transmit Inquiry to Andira Ramadhan Jayadwi
+            </button>
+
+            <div id="dispatchStatus" class="hidden p-3 rounded bg-navy-900 border border-gold-500/40 text-gold-400 text-xs"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-950 text-slate-400 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-navy-800">
+        <div>
+          <div class="font-editorial text-lg font-semibold text-white">ANDIRA RAMADHAN JAYADWI</div>
+          <div class="text-xs text-gold-400 mt-0.5">Cimahi, Indonesia</div>
+          <div class="text-xs italic text-slate-400 mt-1">"Driven by curiosity. Connected through collaboration."</div>
+        </div>
+        <div class="flex flex-wrap gap-4 text-xs text-slate-300">
+          <a href="#about" class="hover:text-gold-400">About</a>
+          <a href="#experience" class="hover:text-gold-400">Experience</a>
+          <a href="#affiliations" class="hover:text-gold-400">Affiliations</a>
+          <a href="#achievements" class="hover:text-gold-400">Achievements</a>
+          <a href="#global-affairs" class="hover:text-gold-400">Global Affairs</a>
+          <a href="#gallery" class="hover:text-gold-400">Gallery</a>
+          <a href="#contact" class="hover:text-gold-400">Contact</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
+        <div>© 2026 Andira Ramadhan Jayadwi. All rights reserved.</div>
+        <div>Independent Youth Leadership Portfolio · IMUN Student Ambassador · Cimahi, Indonesia</div>
+        <a href="https://instagram.com/andy" target="_blank" rel="noopener noreferrer" class="text-gold-400 hover:underline">@andy · Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EXECUTIVE BRIEF & CREDENTIAL MODAL -->
+  <div id="dossierModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4" onclick="if(event.target===this) closeModal()">
+    <div class="bg-navy-900 border border-navy-700 rounded-lg max-w-lg w-full p-6 text-white">
+      <div class="flex items-start justify-between gap-4 border-b border-navy-800 pb-4">
+        <div>
+          <span id="modalTag" class="text-[10px] uppercase tracking-widest text-gold-400 font-semibold">Executive Diplomatic Brief</span>
+          <h3 id="modalTitle" class="font-editorial text-2xl font-semibold text-white mt-1">ANDIRA RAMADHAN JAYADWI</h3>
+          <p id="modalSub" class="text-xs text-slate-400 mt-0.5">IMUN Student Ambassador 2026 · Cimahi, Indonesia</p>
+        </div>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-white text-xl leading-none">&times;</button>
+      </div>
+      <div id="modalBody" class="py-4 text-xs sm:text-sm text-slate-300 space-y-2.5 leading-relaxed"></div>
+      <div class="pt-4 border-t border-navy-800 flex justify-end">
+        <button onclick="closeModal()" class="px-4 py-2 rounded bg-gold-500 text-navy-950 text-xs font-semibold hover:bg-gold-400 transition">Close Dossier</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SCRIPTS -->
+  <script>
+    function updateClock() {
+      const clockEl = document.getElementById('wibClock');
+      if (!clockEl) return;
+      try {
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString('en-GB', {
+          timeZone: 'Asia/Jakarta',
+          hour: '2-digit',
+          minute: '2-digit',
+          second: '2-digit'
+        });
+        clockEl.textContent = `Indonesia Standard Time (WIB · ${timeStr})`;
+      } catch (e) {
+        clockEl.textContent = 'Indonesia Standard Time (WIB)';
+      }
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    let isEditing = false;
+    function toggleEditMode() {
+      isEditing = !isEditing;
+      document.body.classList.toggle('edit-active', isEditing);
+      document.querySelectorAll('[data-editable]').forEach(el => {
+        el.contentEditable = isEditing;
+      });
+      const label = document.getElementById('editBtnLabel');
+      const dot = document.getElementById('editDot');
+      if (isEditing) {
+        label.textContent = 'Save Edits';
+        dot.classList.remove('bg-gold-400');
+        dot.classList.add('bg-emerald-400');
+      } else {
+        label.textContent = 'Edit Mode';
+        dot.classList.remove('bg-emerald-400');
+        dot.classList.add('bg-gold-400');
+      }
+    }
+
+    function filterHonours(category, btn) {
+      document.querySelectorAll('.honour-tab').forEach(t => {
+        t.classList.remove('bg-gold-500', 'text-navy-950');
+        t.classList.add('bg-navy-900', 'border', 'border-navy-800', 'text-slate-300');
+      });
+      btn.classList.remove('bg-navy-900', 'border', 'border-navy-800', 'text-slate-300');
+      btn.classList.add('bg-gold-500', 'text-navy-950');
+
+      document.querySelectorAll('.honour-card').forEach(card => {
+        const cats = card.getAttribute('data-cat');
+        card.style.display = (category === 'all' || cats.includes(category)) ? 'flex' : 'none';
+      });
+    }
+
+    function filterGallery(media, btn) {
+      document.querySelectorAll('.gal-tab').forEach(t => {
+        t.classList.remove('bg-gold-500', 'text-navy-950');
+        t.classList.add('bg-navy-900', 'border', 'border-navy-800', 'text-slate-300');
+      });
+      btn.classList.remove('bg-navy-900', 'border', 'border-navy-800', 'text-slate-300');
+      btn.classList.add('bg-gold-500', 'text-navy-950');
+
+      document.querySelectorAll('.gal-card').forEach(card => {
+        const itemMedia = card.getAttribute('data-media');
+        card.style.display = (media === 'all' || itemMedia === media) ? 'block' : 'none';
+      });
+    }
+
+    function openBriefModal() {
+      document.getElementById('modalTag').textContent = 'Executive Diplomatic Brief';
+      document.getElementById('modalTitle').textContent = 'ANDIRA RAMADHAN JAYADWI';
+      document.getElementById('modalSub').textContent = 'Student Ambassador · IMUN 2026 · Cimahi, Indonesia';
+      document.getElementById('modalBody').innerHTML = `
+        <p><strong class="text-white">Role:</strong> Student | IMUN Student Ambassador | Youth Engagement Advocate</p>
+        <p><strong class="text-white">Active 2026 Affiliations:</strong> International Model United Nations (IMUN), ASEAN Youth Organization (AYO), and UNICEF YuWaah / U-Report.</p>
+        <p><strong class="text-white">Core Focus Areas:</strong> UN Parliamentary Procedure, Multilateral Diplomacy, SDG 4 (Quality Education), and SDG 17 (Partnerships for the Goals).</p>
+        <p><strong class="text-white">Official Contact:</strong> andira123467@gmail.com · Instagram @andy</p>
+      `;
+      document.getElementById('dossierModal').classList.remove('hidden');
+    }
+
+    function inspectCredential(title, code, issuer, desc) {
+      document.getElementById('modalTag').textContent = code;
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalSub').textContent = issuer;
+      document.getElementById('modalBody').innerHTML = `
+        <p>${desc}</p>
+        <div class="p-3 rounded bg-navy-950 border border-navy-800 text-xs text-gold-400">
+          Holder: Andira Ramadhan Jayadwi · Base: Cimahi, Indonesia
+        </div>
+      `;
+      document.getElementById('dossierModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('dossierModal').classList.add('hidden');
+    }
+
+    function copyEmail() {
+      const email = document.getElementById('emailText').textContent.trim();
+      navigator.clipboard.writeText(email).then(() => {
+        const btn = document.getElementById('copyEmailBtn');
+        btn.textContent = '✓ Copied to clipboard';
+        setTimeout(() => {
+          btn.textContent = 'Copy email address';
+        }, 2500);
+      });
+    }
+
+    function handleDispatch(e) {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value;
+      const email = document.getElementById('senderEmail').value;
+      const topic = document.getElementById('inquiryTopic').value;
+      const msg = document.getElementById('dispatchMsg').value;
+
+      const status = document.getElementById('dispatchStatus');
+      status.classList.remove('hidden');
+      status.textContent = `Diplomatic dispatch prepared for Andira Ramadhan Jayadwi (${topic}). Opening mail client...`;
+
+      const mailtoLink = `mailto:andira123467@gmail.com?subject=${encodeURIComponent('[' + topic + '] Inquiry from ' + name)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\nCategory: ' + topic + '\n\n' + msg)}`;
+      window.location.href = mailtoLink;
+    }
+  </script>
+</body>
+</html>
